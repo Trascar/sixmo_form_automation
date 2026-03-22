@@ -1,0 +1,14 @@
+{
+  "answers": {
+    "house": "Гриффиндор",
+    "owl_name": "Букля",
+    "school": "Хогвартс",
+    "platform": "Платформа 9 3/4",
+    "quidditch_item": "Снитч"
+  },
+  "artifact_file": {
+    "filename": "artifact.txt",
+    "content": "крестраж",
+    "content_type": "text/plain"
+  }
+}
